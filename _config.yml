@@ -1,0 +1,4 @@
+# Disables Jekyll processing so GitHub Pages serves the HTML as-is.
+# Without this, files/folders starting with _ get ignored by Jekyll.
+exclude: []
+plugins: []
